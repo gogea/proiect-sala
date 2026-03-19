@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delta Shine Tulcea | Spălătorie Auto Profesională</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS - Design și Stil */
+        :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #00aaff;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--light);
+        }
+
+        /* Navigație */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 25px; }
+
+        .btn {
+            background: var(--secondary-blue);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover { transform: scale(1.05); }
+
+        /* Secțiuni */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Program Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .today {
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        /* Contact & Form */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, select, textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><i class="fas fa-car-wash"></i> Delta Shine Tulcea</div>
+        <ul class="nav-links">
+            <li><a href="#acasa">Acasă</a></li>
+            <li><a href="#servicii">Servicii</a></li>
+            <li><a href="#programari">Programări</a></li>
+            <li><a href="#contact">Locație</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="acasa">
+        <h1>Redăm strălucirea mașinii tale</h1>
+        <p>Servicii de detailing profesional la porțile Deltei.</p>
+        <a href="#programari" class="btn">Fă o programare</a>
+    </section>
+
+    <div class="container">
+        <div class="grid">
+            <div class="card">
+                <h3><i class="fas fa-clock"></i> Program de Lucru</h3>
+                <table>
+                    <tr id="day-1"><td>Luni - Vineri</td><td>08:00 - 20:00</td></tr>
+                    <tr id="day-6"><td>Sâmbătă</td><td>08:00 - 18:00</td></tr>
+                    <tr id="day-0"><td>Duminică</td><td>09:00 - 14:00</td></tr>
+                </table>
+                <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt"></i> Str. Babadag, Nr. 158, Tulcea</p>
+            </div>
+
+            <div class="card" id="programari">
+                <h3><i class="fas fa-calendar-alt"></i> Programare Online</h3>
+                <form id="bookingForm">
+                    <input type="text" placeholder="Nume Complet" required>
+                    <input type="tel" placeholder="Telefon" required>
+                    <select required>
+                        <option value="">Alege Serviciul</option>
+                        <option value="exterior">Spălare Exterior (30 RON)</option>
+                        <option value="interior">Cosmetică Interior (50 RON)</option>
+                        <option value="complet">Pachet Complet (70 RON)</option>
+                    </select>
+                    <input type="datetime-local" required>
+                    <button type="submit" class="btn" style="border: none; cursor: pointer;">Trimite Cererea</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Delta Shine Tulcea - Strălucire la fiecare kilometru.</p>
+    </footer>
+
+    <script>
+        // JavaScript - Funcționalitate
+        
+        // 1. Evidențiere zi curentă în program
+        const d = new Date();
+        const day = d.getDay(); // 0 (Dum) - 6 (Sam)
+        let elementId = (day >= 1 && day <= 5) ? "day-1" : "day-" + day;
+        document.getElementById(elementId).classList.add("today");
+
+        // 2. Gestionare Formular
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mulțumim! Te vom contacta în cel mai scurt timp pentru confirmarea programării la Delta Shine Tulcea.');
+            this.reset();
+        });
+
+        // 3. Scroll Lin
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
